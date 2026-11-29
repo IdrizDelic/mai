@@ -49,14 +49,14 @@ export default function Home() {
           fontWeight: "bold",
         }}
       >
-        My very first Next.js application 🚀
+        My second  Next.js application 🚀
       </p>
 
       <p style={{ color: "#666" }}>
         Built by Idriz with a little help from Mimi 🐱
       </p>
 
-      {/* <p
+      {/* { <p
         style={{
           color: "#666",
           marginTop: "15px",
@@ -68,7 +68,7 @@ export default function Home() {
         encouragement, and initial guidance that helped me get started
         on this journey. Thank you for pointing me in the right direction
         with Next.js, Vercel, and modern web development.
-      </p> */}
+      </p>} */}
 
       <p
         style={{
